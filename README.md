@@ -33,4 +33,7 @@ The tool converts `*.apti_tex` files into `*.DDS` (BC3/DXT5) for editing in appl
 
 ## Usage
 Run the main script:
+**python apti_texTool.py**
 
+
+Then use the GUI buttons to export or import textures.
