@@ -1,4 +1,4 @@
-import ui
+from Lib import ui
 
 try:
     if __name__ == "__main__":

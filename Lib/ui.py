@@ -1,7 +1,7 @@
 import tkinter as tk
 import tkinter.font as tkFont
 from tkinter import filedialog
-import export_import
+from Lib import export_import
 
 class App:
     
