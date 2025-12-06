@@ -7,7 +7,7 @@ class App:
     
     def __init__(self, root):
         #setting title
-        root.title("undefined")
+        root.title("apti_tex Tool")
         #setting window size
         width=600
         height=500
@@ -49,7 +49,7 @@ class App:
         import_button["font"] = ft
         import_button["fg"] = "#000000"
         import_button["justify"] = "center"
-        import_button["text"] = "Import"
+        import_button["text"] = "Import!"
         import_button.place(x=380,y=160,width=160,height=53)
         import_button["command"] = self.import_button_command
 
