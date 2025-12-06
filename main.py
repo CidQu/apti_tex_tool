@@ -1,4 +1,7 @@
 import ui
 
-if __name__ == "__main__":
-    ui()
+try:
+    if __name__ == "__main__":
+        ui()
+except Exception as e:
+    pass
